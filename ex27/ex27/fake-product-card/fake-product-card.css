@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+.card {
+  border-radius: 10px;
+  border: none;
+}
+
+.card:hover {
+  box-shadow: 5px 6px 6px 2px #cccecf;
+}
+
+.percent {
+  background-color: #ffc107;
+  color: white;
+  padding: 5px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.wishlist {
+  background: #eee;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.img-container {
+  position: relative;
+}
+
+.img-container .first {
+  position: absolute;
+  width: 100%;
+}
+
+.img-scale {
+  width: 200px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.product-detail-container {
+  padding: 10px;
+}
+
+.ratings i {
+  color: #a9a6a6;
+}
+
+.count {
+  color: #a9a6a6;
+}
